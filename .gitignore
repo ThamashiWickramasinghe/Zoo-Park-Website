@@ -1,0 +1,25 @@
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Local database credentials
+db_connect.php
+
+# Database backups and temporary files
+*.sql
+*.sql.gz
+*.bak
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor settings
+.vscode/
+
+# Temporary files
+*.log
+*.tmp

@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore the animals and wildlife habitats at Zoo Parc, including our special giant panda section.">
+    <title>Zoo Parc | Our Animals</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="animal.css">
+</head>
+<body>
+
+    <!-- Shared Zoo Parc navigation -->
+    <header class="header">
+        <nav class="menu-bar">
+            <a href="home.html" class="logo">
+                <span class="logo-main">Zoo</span><span class="logo-highlight">Parc</span>
+            </a>
+
+            <input type="checkbox" id="menu-toggle">
+            <label for="menu-toggle" class="menu-icon" aria-label="Open navigation menu">
+                <i class="fas fa-bars"></i>
+            </label>
+
+            <ul class="nav-links">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+
+                <li class="dropdown">
+                    <a href="visit.html">Visit <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="visit.html">Opening Hours</a>
+                        <a href="visit.html">Tickets</a>
+                        <a href="visit.html#dining">Dining Areas</a>
+                        <a href="visit.html#shopping">Shopping Centers</a>
+                    </div>
+                </li>
+
+                <li >
+                    <a href="animal.html" class="active">Animals </a>
+                    
+                </li>
+
+                <li><a href="conservation.html">Events & Programmes</a></li>
+                <li><a href="login.php" class="nav-login">Login</a></li>
+                <li><a href="register.php" class="nav-membership">Become a Member</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero -->
+        <section class="animal-hero" id="top">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <span class="eyebrow"><i class="fa-solid fa-leaf"></i> EXPLORE. DISCOVER. PROTECT.</span>
+                <h1>Meet the<br><span>Wildlife</span></h1>
+                <p>Discover amazing animals, explore the habitats they call home and learn how Zoo Parc works to protect wildlife.</p>
+                <a href="#exhibits" class="hero-button">Explore Our Animals <i class="fa-solid fa-arrow-down"></i></a>
+            </div>
+            <div class="hero-caption">A WORLD OF WILDLIFE, ALL IN ONE PLACE</div>
+        </section>
+
+        <!-- Introduction -->
+        <section class="intro-section section-wrap">
+            <div class="section-kicker">WELCOME TO THE WILD SIDE</div>
+            <h2>Discover the animals of <span>Zoo Parc</span></h2>
+            <p class="intro-copy">Explore our exhibits and get closer to more than 2,000 animals representing over 200 species. From the grasslands of the African Savanna to the forests of the Pacific Northwest, every habitat offers something special to discover.</p>
+            <div class="intro-highlights">
+                <div><strong>2,000+</strong><span>Animals to discover</span></div>
+                <div><strong>200+</strong><span>Species represented</span></div>
+                <div><strong>1</strong><span>Shared mission: conservation</span></div>
+            </div>
+        </section>
+
+        <!-- Special panda feature -->
+        <section class="panda-feature" id="pandas">
+            <div class="panda-image">
+                <img src="images/panda1.gif.jpg" alt="Giant panda at Zoo Parc">
+                <span class="image-tag"><i class="fa-solid fa-star"></i> SPECIAL FEATURE</span>
+            </div>
+            <div class="panda-content">
+                <div class="section-kicker">OUR SPECIAL ANIMAL</div>
+                <h2>Meet the <span>Giant Pandas</span></h2>
+                <p class="panda-lead">Get to know Bao Li and Qing Bao, and discover the work taking place to support giant panda conservation.</p>
+                <div class="panda-names">
+                    <article>
+                        <img src="images/pandababy1.gif" alt="Bao Li the giant panda">
+                        <div><h3>Bao Li</h3><p>Male · Born August 4, 2023</p><small>His name brings together the meanings of precious treasure, vitality and strength.</small></div>
+                    </article>
+                    <article>
+                        <img src="images/pandababy2.gif" alt="Qing Bao the giant panda">
+                        <div><h3>Qing Bao</h3><p>Female · Born September 12, 2023</p><small>Her name means green treasure and reflects the lush mountain habitat of pandas.</small></div>
+                    </article>
+                </div>
+                <p class="panda-description">The giant panda conservation programme brings together scientific research, habitat preservation, international collaboration and public engagement. Zoo Parc's panda habitat improvements include climbing structures, rockwork, water features and upgraded ventilation to support the bears' wellbeing.</p>
+                <a class="text-link" href="#panda-conservation">Discover the conservation work <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </section>
+
+        <section class="panda-conservation section-wrap" id="panda-conservation">
+            <div class="panda-conservation-image">
+                <img src="images/panda3.gif" alt="Giant panda conservation">
+            </div>
+            <div class="panda-conservation-copy">
+                <div class="section-kicker">PROTECTING A PRECIOUS SPECIES</div>
+                <h2>Every panda has a <span>future worth protecting</span></h2>
+                <p>Our Giant Panda Conservation Program supports a comprehensive approach to protecting this remarkable species. Research helps scientists understand panda biology, behaviour, nutritional needs, reproductive habits and genetic diversity.</p>
+                <p>Zoo Parc also aims to raise $25 million to support the future of giant pandas and protect the mountain forest habitats they call home. Visitors, members and donors play an important role in supporting this work.</p>
+            </div>
+        </section>
+
+        <!-- Exhibits -->
+        <section class="exhibits-section" id="exhibits">
+            <div class="section-wrap">
+                <div class="section-heading">
+                    <div class="section-kicker">EXPLORE OUR HABITATS</div>
+                    <h2>Wildlife from <span>around the world</span></h2>
+                    <p>Meet some of the amazing animals you can discover across our featured exhibits.</p>
+                </div>
+
+                <!-- African Savanna -->
+                <article class="exhibit-block" id="african-savanna">
+                    <div class="exhibit-heading">
+                        <div><span class="exhibit-number">01</span><h3>African Savanna</h3></div>
+                        <p>Explore the vast grasslands of East Africa, home to remarkable predators and large herbivores. This exhibit showcases animals that live on these shrinking wild grasslands.</p>
+                    </div>
+                    <div class="animal-grid">
+                        <div class="animal-card"><img src="images/africansavanna-gallery.gif" alt="African lion"><div><h4>African Lion</h4><p>A powerful predator of the African grasslands.</p></div></div>
+                        <div class="animal-card"><img src="images/Giraffe.gif" alt="Giraffe"><div><h4>Giraffe</h4><p>A tall browser recognised by its long neck and patterned coat.</p></div></div>
+                        <div class="animal-card"><img src="images/Hippopotamus.gif" alt="Hippopotamus"><div><h4>Hippopotamus</h4><p>A large semi-aquatic mammal found in African waterways.</p></div></div>
+                        <div class="animal-card"><img src="images/Ostrich.gif" alt="Ostrich"><div><h4>Ostrich</h4><p>A large, flightless bird native to Africa.</p></div></div>
+                        <div class="animal-card"><img src="images/Patas Monkey.gif" alt="Patas monkey"><div><h4>Patas Monkey</h4><p>A quick-moving primate of open African habitats.</p></div></div>
+                        <div class="animal-card"><img src="images/Zebra.gif" alt="Zebra"><div><h4>Zebra</h4><p>A grassland animal known for its distinctive stripes.</p></div></div>
+                    </div>
+                </article>
+
+                <!-- Australasia -->
+                <article class="exhibit-block" id="australasia">
+                    <div class="exhibit-heading">
+                        <div><span class="exhibit-number">02</span><h3>Australasia</h3></div>
+                        <p>Discover animals from Australia, New Zealand, Papua New Guinea and the islands of the South Pacific, including pouched mammals and remarkable birds.</p>
+                    </div>
+                    <div class="animal-grid">
+                        <div class="animal-card"><img src="images/Emu.gif" alt="Emu"><div><h4>Emu</h4><p>A large flightless bird native to Australia.</p></div></div>
+                        <div class="animal-card"><img src="images/Kookaburra.gif" alt="Kookaburra"><div><h4>Kookaburra</h4><p>A distinctive Australian bird known for its call.</p></div></div>
+                        <div class="animal-card"><img src="images/australasia.gif" alt="Snow leopard"><div><h4>Snow Leopard</h4><p>A mountain-dwelling big cat featured in the supplied exhibit collection.</p></div></div>
+                        <div class="animal-card"><img src="images/Wallaby.gif" alt="Wallaroo or wallaby"><div><h4>Wallaroo / Wallaby</h4><p>Pouched mammals found in the Australasian region.</p></div></div>
+                    </div>
+                </article>
+
+                <!-- Butterfly Garden -->
+                <article class="exhibit-block" id="butterfly-garden">
+                    <div class="exhibit-heading">
+                        <div><span class="exhibit-number">03</span><h3>Butterfly Garden</h3></div>
+                        <p>Walk through a beautiful garden where hundreds of free-flying butterflies represent species native to North America. Learn about the butterfly life cycle and watch new butterflies emerge from their chrysalises.</p>
+                    </div>
+                    <div class="butterfly-feature-grid">
+                        <div class="butterfly-feature"><img src="images/butterfly-garden.gif" alt="Butterfly garden"><div><h4>Free-flying Butterflies</h4><p>Observe butterflies moving freely through the garden environment.</p></div></div>
+                        <div class="butterfly-feature"><img src="images/bee.gif" alt="Bee house"><div><h4>Bee House Tips</h4><p>Explore information about creating supportive spaces for pollinators.</p></div></div>
+                        <div class="butterfly-feature"><img src="images/pesticides.gif" alt="Pesticides information"><div><h4>About Pesticides</h4><p>Learn why thoughtful pesticide use matters for garden wildlife.</p></div></div>
+                    </div>
+                </article>
+
+                <!-- Living Northwest Trail -->
+                <article class="exhibit-block" id="northwest-trail">
+                    <div class="exhibit-heading">
+                        <div><span class="exhibit-number">04</span><h3>Living Northwest Trail</h3></div>
+                        <p>This exhibit highlights conservation successes and actions that help create a healthy Northwest for animals and people. Discover local wildlife through close-up experiences and interactive learning.</p>
+                    </div>
+                    <div class="animal-grid">
+                        <div class="animal-card"><img src="images/Brown Bear.gif" alt="Brown bear"><div><h4>Brown Bear</h4><p>A much-loved species of the Northwest.</p></div></div>
+                        <div class="animal-card"><img src="images/Elk.gif" alt="Elk"><div><h4>Elk</h4><p>A large hoofed mammal found in forest and mountain habitats.</p></div></div>
+                        <div class="animal-card"><img src="images/Gray Wolf.gif" alt="Gray wolf"><div><h4>Gray Wolf</h4><p>A social wild canine and important part of its ecosystem.</p></div></div>
+                        <div class="animal-card"><img src="images/Lynx.gif" alt="Lynx"><div><h4>Lynx</h4><p>A wild cat included among the trail's newer additions.</p></div></div>
+                        <div class="animal-card"><img src="images/Mountain Goat.gif" alt="Mountain goat"><div><h4>Mountain Goat</h4><p>A sure-footed animal adapted to rugged mountain terrain.</p></div></div>
+                        <div class="animal-card"><img src="images/Snowy Owl.gif" alt="Snowy owl"><div><h4>Snowy Owl</h4><p>A striking owl associated with cold northern landscapes.</p></div></div>
+                        <div class="animal-card"><img src="images/Steller's Sea Eagle.gif" alt="Steller's sea eagle"><div><h4>Steller's Sea Eagle</h4><p>A large sea eagle featured in the Northwest collection.</p></div></div>
+                        <div class="animal-card"><img src="images/River Otter.gif" alt="River otter"><div><h4>River Otter</h4><p>An aquatic mammal that thrives in healthy waterways.</p></div></div>
+                        <div class="animal-card"><img src="images/Western pond turtle.gif" alt="Western pond turtle"><div><h4>Western Pond Turtle</h4><p>An endangered turtle supported by a head-start conservation centre.</p></div></div>
+                    </div>
+                </article>
+
+                <!-- Temperate Forest -->
+                <article class="exhibit-block" id="temperate-forest">
+                    <div class="exhibit-heading">
+                        <div><span class="exhibit-number">05</span><h3>Temperate Forest</h3></div>
+                        <p>Temperate forests support a diverse range of life. This zone includes red pandas, Asian cranes, maned wolves, Chilean flamingos, temperate wetlands and the smaller creatures of Bug World.</p>
+                    </div>
+                    <div class="animal-grid">
+                        <div class="animal-card"><img src="images/Chilean Flamingo.gif" alt="Chilean flamingo"><div><h4>Chilean Flamingo</h4><p>A wading bird found in South American wetlands.</p></div></div>
+                        <div class="animal-card"><img src="images/Maned Wolf.gif" alt="Maned wolf"><div><h4>Maned Wolf</h4><p>A distinctive long-legged canid of South America.</p></div></div>
+                        <div class="animal-card"><img src="images/Kunekune Pig.gif" alt="Kunekune pig"><div><h4>Kunekune Pig</h4><p>A domestic pig breed included in the forest zone.</p></div></div>
+                        <div class="animal-card"><img src="images/Partula Snail.gif" alt="Partula snail"><div><h4>Partula Snail</h4><p>A small island snail represented in the exhibit.</p></div></div>
+                        <div class="animal-card"><img src="images/Red-crowned Crane.gif" alt="Red-crowned crane"><div><h4>Red-crowned Crane</h4><p>An elegant crane known for its red crown.</p></div></div>
+                        <div class="animal-card"><img src="images/Red Panda.gif" alt="Red panda"><div><h4>Red Panda</h4><p>A tree-dwelling mammal featured in the forest habitat.</p></div></div>
+                        <div class="animal-card"><img src="images/White-naped Crane.gif" alt="White-naped crane"><div><h4>White-naped Crane</h4><p>A crane species included in the temperate forest exhibit.</p></div></div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Animal care -->
+        <section class="care-section">
+            <div class="care-image"><img src="images/sealion.gif" alt="Sea lion at Zoo Parc"></div>
+            <div class="care-content">
+                <div class="section-kicker">ANIMAL WELLBEING COMES FIRST</div>
+                <h2>Caring for animals is at the heart of <span>what we do</span></h2>
+                <p>Our goal is to help save species, and the health of the animals under our care is the first step. A young giraffe, an adult gorilla and an elderly penguin each need different environments to flourish.</p>
+                <p>Veterinary medicine, nutrition, animal care and habitat design work together to provide individual care for every animal throughout its life.</p>
+                <a href="conservation.html" class="care-link">Discover our conservation work <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Shared Zoo Parc footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-column footer-about">
+                <a href="home.html" class="footer-logo">Zoo<span>Parc</span></a>
+                <p>Discover the beauty of wildlife, experience unforgettable adventures and join us in protecting animals and their natural habitats.</p>
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Wikipedia"><i class="fab fa-wikipedia-w"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-column">
+                <h3>Contact Us</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Zoo Parc, New York</p>
+                <p><i class="fas fa-envelope"></i> zooparcnewyork@email.com</p>
+                <p><i class="fas fa-phone"></i> 223-8654-0986</p>
+            </div>
+
+            <div class="footer-column">
+                <h3>Explore Zoo Parc</h3>
+                <a href="about.html">About Us</a>
+                <a href="animal.html">Our Animals</a>
+                <a href="conservation.html">Conservation</a>
+                <a href="conservation.html">Events &amp; Programmes</a>
+                <a href="register.php">Membership</a>
+            </div>
+
+            <div class="footer-column newsletter">
+                <h3>Stay Connected</h3>
+                <p>Subscribe to our newsletter for wildlife updates, exciting events and zoo news.</p>
+                <form action="#" method="post">
+                    <input type="email" placeholder="Enter your email" aria-label="Email address" required>
+                    <button type="submit" aria-label="Subscribe"><i class="fas fa-arrow-right"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Zoo Parc Conservation Society. All Rights Reserved.</p>
+            <p>Designed with <i class="fas fa-heart"></i> for Wildlife.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

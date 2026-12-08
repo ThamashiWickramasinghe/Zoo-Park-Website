@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore Zoo Parc conservation programmes, wildlife protection projects, events and educational experiences.">
+    <title>Zoo Parc | Conservation, Events &amp; Programmes</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="conservation.css">
+</head>
+<body>
+
+    <!-- Shared Zoo Parc navigation. This header is static and scrolls with the page. -->
+    <header class="site-header">
+        <nav class="menu-bar">
+            <a href="home.html" class="logo" aria-label="Zoo Parc home"><span class="logo-main">Zoo</span><span class="logo-highlight">Parc</span></a>
+
+            <input type="checkbox" id="menu-toggle">
+            <label for="menu-toggle" class="menu-icon" aria-label="Open navigation menu">
+                <i class="fas fa-bars"></i>
+            </label>
+
+            <ul class="nav-links">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li class="dropdown">
+                    <a href="visit.html">Visit <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="visit.html">Opening Hours</a>
+                        <a href="visit.html">Tickets</a>
+                        <a href="visit.html#dining">Dining Areas</a>
+                        <a href="visit.html#shopping">Shopping Centers</a>
+                    </div>
+                </li>
+                <li >
+                    <a href="animal.html">Animals </i></a>
+                    
+                </li>
+                <li><a href="#events" class="active">Events &amp; Programmes</a></li>
+                <li><a href="login.php" class="nav-login">Login</a></li>
+                <li><a href="register.php" class="nav-membership">Become a Member</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Page hero -->
+        <section class="page-hero">
+            <div class="hero-shade"></div>
+            <div class="hero-content">
+                <span class="eyebrow"><i class="fa-solid fa-leaf"></i> DISCOVER • LEARN • TAKE ACTION</span>
+                <h1>Protecting Wildlife.<br><span>Creating Experiences.</span></h1>
+                <p>Explore the conservation work that helps protect wildlife and discover events that bring visitors closer to the natural world.</p>
+                <div class="hero-actions">
+                    <a href="#conservation" class="button button-gold">Our Conservation Work</a>
+                    <a href="#events" class="button button-outline">Explore Events</a>
+                </div>
+            </div>
+            <div class="hero-note">WILDLIFE CONSERVATION STARTS WITH ALL OF US</div>
+        </section>
+
+        <!-- Intro -->
+        <section class="intro-section content-width">
+            <span class="section-label">OUR PURPOSE</span>
+            <h2>A place for <span>wildlife and people</span></h2>
+            <p>Zoo Parc brings together conservation, education and memorable experiences. Through local and international partnerships, research, habitat protection and community support, we work towards a future where wildlife and people can thrive together.</p>
+            <div class="intro-links">
+                <a href="#conservation"><i class="fa-solid fa-earth-americas"></i><span>Conservation projects</span></a>
+                <a href="#events"><i class="fa-solid fa-calendar-days"></i><span>Events and programmes</span></a>
+                <a href="register.php"><i class="fa-solid fa-users"></i><span>Become a member</span></a>
+            </div>
+        </section>
+
+        <!-- Conservation section -->
+        <section class="conservation-section" id="conservation">
+            <div class="content-width">
+                <div class="section-heading">
+                    <span class="section-label">MAKE A DIFFERENCE</span>
+                    <h2>Conservation <span>Partners</span></h2>
+                    <h3>Creating living landscapes for wildlife and people</h3>
+                    <p>Our conservation partners work within the land mosaic of human areas and protected natural areas to promote sustainable living for both people and animals. Wildlife needs access to the human-dominated regions surrounding protected areas, and sustainable coexistence can benefit both people and wildlife.</p>
+                    <p>Worldwide partners and Zoo Parc carry out international conservation efforts through research, education, capacity building, habitat and species conservation, and support for local communities.</p>
+                </div>
+
+                <div class="impact-heading">
+                    <span class="section-label">LOCAL AND GLOBAL ACTION</span>
+                    <h2>Conservation <span>Impact</span></h2>
+                    <p>Discover some of the programmes supported by Zoo Parc and its conservation partners.</p>
+                </div>
+
+                <div class="conservation-grid">
+                    <article class="conservation-card">
+                        <img src="images/conservation3.gif" alt="American burying beetle conservation programme">
+                        <div class="card-content">
+                            <span class="card-number">01 / SPECIES RECOVERY</span>
+                            <h3>American Burying Beetle Recovery Program</h3>
+                            <p>The American burying beetle has drastically declined in numbers and range. The Zoo continues to monitor reintroduced beetle populations and supplement them annually with captive-raised beetles.</p>
+                        </div>
+                    </article>
+
+                    <article class="conservation-card">
+                        <img src="images/conservation4.gif" alt="Eastern box turtle breeding programme">
+                        <div class="card-content">
+                            <span class="card-number">02 / BREEDING PROGRAMME</span>
+                            <h3>Eastern Box Turtle Breeding Program</h3>
+                            <p>Starting in 2019, a cooperative programme between RIDEM Division of Fish and Wildlife and the Parc Zoo was established to house and breed eastern box turtles, a Rhode Island native species.</p>
+                        </div>
+                    </article>
+
+                    <article class="conservation-card">
+                        <img src="images/conservation6.gif" alt="Eastern spadefoot conservation">
+                        <div class="card-content">
+                            <span class="card-number">03 / HABITAT PROTECTION</span>
+                            <h3>Operation Spadefoot Rhode Island</h3>
+                            <p>The eastern spadefoot is the state's rarest toad. Loss of breeding habitat is causing populations to decline in Rhode Island and much of New England. This programme works to support the species.</p>
+                        </div>
+                    </article>
+
+                    <article class="conservation-card">
+                        <img src="images/conservation7.gif" alt="Project Selva rainforest conservation">
+                        <div class="card-content">
+                            <span class="card-number">04 / RAINFOREST</span>
+                            <h3>Project SELVA</h3>
+                            <p>Project Selva works with indigenous communities in the upper Amazon Basin of Peru to help provide a continuous revenue stream that does not involve timber harvest or oil extraction.</p>
+                        </div>
+                    </article>
+
+                    <article class="conservation-card">
+                        <img src="images/conservation5.gif" alt="New England cottontail rabbit">
+                        <div class="card-content">
+                            <span class="card-number">05 / POPULATION SUPPORT</span>
+                            <h3>New England Cottontail Rabbit Repopulation Project</h3>
+                            <p>The rare New England cottontail is a threatened species. The Zoo and regional partners formed the Captive Breeding Working Group as one potential solution for helping the species.</p>
+                        </div>
+                    </article>
+
+                    <article class="conservation-card">
+                        <img src="images/conservation8.gif" alt="Songbird conservation">
+                        <div class="card-content">
+                            <span class="card-number">06 / BIRD CONSERVATION</span>
+                            <h3>Songbird Conservation</h3>
+                            <p>Zoo Parc participates in the North American Songbird SAFE programme. It works to reduce threats to North American songbirds through education and conservation efforts.</p>
+                        </div>
+                    </article>
+
+                    <article class="conservation-card">
+                        <img src="images/conservation9.gif" alt="Timber rattlesnake recovery">
+                        <div class="card-content">
+                            <span class="card-number">07 / SPECIES RECOVERY</span>
+                            <h3>Timber Rattlesnake Recovery Program</h3>
+                            <p>This species is seriously threatened in New York. The Zoo has agreed to receive and hold timber rattlesnakes from endangered New York populations.</p>
+                        </div>
+                    </article>
+
+                    <article class="conservation-card">
+                        <img src="images/conservation10.gif" alt="Tree kangaroo conservation">
+                        <div class="card-content">
+                            <span class="card-number">08 / HABITAT CONSERVATION</span>
+                            <h3>Tree Kangaroo Conservation Program</h3>
+                            <p>Native to the mountainous rainforests of Papua New Guinea, this critically endangered species needs support. The Zoo has supported wildlife and habitat conservation programmes, including the Tree Kangaroo Species Survival Plan and SAFE programme.</p>
+                        </div>
+                    </article>
+
+                    <article class="conservation-card">
+                        <img src="images/conservation11.gif" alt="Hornbill conservation">
+                        <div class="card-content">
+                            <span class="card-number">09 / NESTING HABITATS</span>
+                            <h3>Bringing Back Hornbills</h3>
+                            <p>Deforestation has reduced the large trees with natural nest cavities used by Borneo's hornbills. A zoo-driven project led to the first documented instance of rhinoceros hornbills using an artificial nest box to raise a chick.</p>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="conservation-quote">
+                    <i class="fa-solid fa-quote-left"></i>
+                    <p>The New York Zoological Society, an organisation based on science and hope that grew to become the Species Conservation Society, launched an endeavour to rescue species 60 years ago, of which the Parc Zoo is a part.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Events section -->
+        <section class="events-section" id="events">
+            <div class="content-width">
+                <div class="section-heading">
+                    <span class="section-label">EXPERIENCE THE ZOO</span>
+                    <h2>Events &amp; <span>Programmes</span></h2>
+                    <h3>Make your visit an unforgettable experience</h3>
+                    <p>Discover special animal experiences, family activities and educational programmes. Membership is required to participate in the various programmes held in our park. Please log in or become a member to find out more and register.</p>
+                    <a href="login.php" class="button button-green">Login to Participate <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+
+                <div class="events-grid">
+                    <article class="event-card">
+                        <div class="event-image"><img src="images/event1.gif" alt="Sea lion show"></div>
+                        <div class="event-content">
+                            <span class="event-type">ANIMAL EXPERIENCE</span>
+                            <h3>The Beauval Sea Lion Show</h3>
+                            <p>Come see and cheer for the graceful sea lions in the beautiful swimming amphitheatre. These fantastic acrobats take part in games of skill and balance, offering families a chance to learn about environmental conservation.</p>
+                            <a href="login.php">Register / Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="event-card">
+                        <div class="event-image"><img src="images/event3.gif" alt="Dragons at Dusk family night"></div>
+                        <div class="event-content">
+                            <span class="event-type">FAMILY EVENT</span>
+                            <h3>Dragons at Dusk Family Night</h3>
+                            <p>Families can enjoy an evening at the Zoo and explore the Dragons &amp; Mythical Creatures walk-through experience, featuring nearly 60 life-size animatronic creatures.</p>
+                            <a href="login.php">Register / Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="event-card">
+                        <div class="event-image"><img src="images/event4.gif" alt="Breakfast with the elephants"></div>
+                        <div class="event-content">
+                            <span class="event-type">BEHIND THE SCENES</span>
+                            <h3>Breakfast with the Elephants</h3>
+                            <p>Enjoy a special breakfast before the Zoo opens, then join the elephant keepers to learn about the elephants' training, health and daily care.</p>
+                            <a href="login.php">Register / Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="event-card">
+                        <div class="event-image"><img src="images/panda4.gif.jpg" alt="Breakfast with the giant pandas"></div>
+                        <div class="event-content">
+                            <span class="event-type">PANDA EXPERIENCE</span>
+                            <h3>Breakfast with the Giant Pandas</h3>
+                            <p>Enjoy a breakfast buffet and join the giant pandas and their keepers for a training session behind the scenes. Meet the professionals who care for these animals.</p>
+                            <a href="login.php">Register / Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="event-card">
+                        <div class="event-image"><img src="images/event2.gif" alt="Brew at the Zoo event"></div>
+                        <div class="event-content">
+                            <span class="event-type">ADULT EVENING EVENT</span>
+                            <h3>Brew at the Zoo</h3>
+                            <p>Experience an adult-only evening at the Zoo with live music, food and opportunities to meet animals during this special outdoor event.</p>
+                            <a href="login.php">Register / Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="event-card">
+                        <div class="event-image"><img src="images/Zebra.gif" alt="Zebra and wildebeest"></div>
+                        <div class="event-content">
+                            <span class="event-type">MORNING EXPERIENCE</span>
+                            <h3>Breakfast with the Zebra &amp; Wildebeest</h3>
+                            <p>Enjoy a hot breakfast and assist zookeepers in setting up the mixed-species yard for zebras, wildebeest and Watusi cattle.</p>
+                            <a href="login.php">Register / Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="event-card">
+                        <div class="event-image"><img src="images/event5.gif" alt="Yoga with the elephants"></div>
+                        <div class="event-content">
+                            <span class="event-type">WELLNESS PROGRAMME</span>
+                            <h3>Yoga with the Elephants</h3>
+                            <p>Take part in a 60-minute yoga class beside the African elephants. The session is suitable for all fitness levels and includes positions designed to strengthen the body and relax the mind.</p>
+                            <a href="login.php">Register / Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="event-card">
+                        <div class="event-image"><img src="images/event6.gif" alt="Conservation classroom programme"></div>
+                        <div class="event-content">
+                            <span class="event-type">EDUCATION PROGRAMME</span>
+                            <h3>Conservation Classroom</h3>
+                            <p>These live, 45-minute programmes include pre- and post-activities that connect students to animals, conservation and careers.</p>
+                            <a href="login.php">Register / Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Closing call to action -->
+        <section class="join-section">
+            <div class="join-inner">
+                <span class="section-label">BE PART OF THE DIFFERENCE</span>
+                <h2>Discover. Participate. <span>Protect.</span></h2>
+                <p>Join Zoo Parc as a member and take part in experiences that connect people with wildlife and conservation.</p>
+                <a href="register.php" class="button button-gold">Explore Membership <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Shared Zoo Parc footer -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-column footer-about">
+                <a href="home.html" class="footer-logo">Zoo<span>Parc</span></a>
+                <p>Stay connected with your favourite animals. Discover wildlife, enjoy memorable experiences and support conservation with Zoo Parc.</p>
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Wikipedia"><i class="fab fa-wikipedia-w"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-column">
+                <h3>Contact Us</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Zoo Parc, New York</p>
+                <p><i class="fas fa-envelope"></i> zooparcnewyork@email.com</p>
+                <p><i class="fas fa-phone"></i> 223-8654-0986</p>
+            </div>
+
+            <div class="footer-column">
+                <h3>Explore Zoo Parc</h3>
+                <a href="about.html">About Us</a>
+                <a href="animal.html">Our Animals</a>
+                <a href="conservation.html">Conservation</a>
+                <a href="conservation.html">Events &amp; Programmes</a>
+                <a href="register.php">Membership</a>
+            </div>
+
+            <div class="footer-column newsletter">
+                <h3>Stay Connected</h3>
+                <p>Subscribe for wildlife updates, conservation news and upcoming events.</p>
+                <form action="#" method="post">
+                    <input type="email" placeholder="Enter your email" aria-label="Email address" required>
+                    <button type="submit" aria-label="Subscribe"><i class="fas fa-arrow-right"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Zoo Parc Conservation Society. All Rights Reserved.</p>
+            <p>Designed with <i class="fas fa-heart"></i> for Wildlife.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
